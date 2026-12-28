@@ -1,0 +1,6 @@
+transformers==5.27.1
+fastapi
+uvicorn[standard]
+torch
+sentencepiece
+pydantic

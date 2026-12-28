@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Downloaded AI model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Other unnecessary files
+.DS_Store
